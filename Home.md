@@ -4,3 +4,5 @@ Welcome to the react-workshop wiki!
 2. [Modular](modular)
 3. [Thinking in React](thinking-in-react)
 4. [Unit Test](test)
+5. [Model/Data Fetching](data)
+6. [Router](router)
