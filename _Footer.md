@@ -1,1 +1,1 @@
-[Feedback plz](https://docs.google.com/a/thoughtworks.com/forms/d/1tc6U4MaeqkEQpCgRYv62SMednrQObp_dff1W1sOrNS8/viewform?usp=send_form)
+[Feedback plz](https://docs.google.com/a/thoughtworks.com/forms/d/1tc6U4MaeqkEQpCgRYv62SMednrQObp_dff1W1sOrNS8/viewform?usp=send_form) or [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/jcouyang/react-workshop?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge) to say(tu) something(cao)
