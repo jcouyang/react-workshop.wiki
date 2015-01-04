@@ -32,16 +32,19 @@ A React component is a class when you
 var MyComponent = React.creatClass()
 ```
 component can be use any where just like a `<div/>`
-```jsx
+```html
 <MyComponent/>
 ```
 component can have attributes as well like what `<div/>` does
-```jsx
+```html
 <MyComponent title="hi, Im Component, What's you name?"/>
 ```
 and they can have children
-```jsx
+```html
 <MyComponent>
   <h1>I'm fine, thank you, and you?</h1>
 </MyComponent>
 ```
+
+## Problem
+create a new component and require it to Hello React!
