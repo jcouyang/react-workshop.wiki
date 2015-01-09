@@ -4,8 +4,29 @@ Through workshop this time, you'll gonna walk-through how a React project should
 
 
 ## Problem
-create a Page Like this using your components!
+1. `git checkout problem-1`
+2. create some components so your page can looks like this!
+![](https://www.evernote.com/shard/s23/sh/3dfd7b42-55ae-4840-bafe-b4071b395fb6/7f1eda9637e75b1d7273aca3019eae44/deep/0/React-Workshop!.png)
 
+## Spoiler
+### CSS you may needed
+```less
+.news-item{
+    margin-left:auto;
+    margin-right:auto;
+    max-width: 600px;
+    max-height:100%;
+    a {
+        text-decoration: none;
+    }
+}
+.search{
+    display: inline-block;
+    
+}
+```
+
+## Modular
 ```html
 <head>
     <script src="build/react.js"></script>
@@ -49,3 +70,8 @@ and they can have children
   <h1>I'm fine, thank you, and you?</h1>
 </MyComponent>
 ```
+
+### Lifecycle of component you will gonna use
+#### getInitialState
+#### componentDidMount
+#### render
