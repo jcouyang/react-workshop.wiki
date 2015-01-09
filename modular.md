@@ -2,6 +2,10 @@ Through workshop this time, you'll gonna walk-through how a React project should
 
 > React is just UI kit, so probably you can manage code any way you want:
 
+
+## Problem
+create a Page Like this using your components!
+
 ```html
 <head>
     <script src="build/react.js"></script>
@@ -45,6 +49,3 @@ and they can have children
   <h1>I'm fine, thank you, and you?</h1>
 </MyComponent>
 ```
-
-## Problem
-create a new component and require it to Hello React!
