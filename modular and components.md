@@ -11,6 +11,7 @@ Through workshop this time, you'll gonna walk-through how a React project should
 ## Spoiler
 ### CSS you may needed
 ```less
+/* main.less */
 .news-item{
     margin-left:auto;
     margin-right:auto;
@@ -51,6 +52,14 @@ a module system will save everything, so what module system is capability for Re
 - [webpack](http://webpack.github.io/) if you want a very complex module system
 - also you can use any module system you want, such as requirejs, but i don't think you need async load in React
 
+### [Browserify](http://browserify.org/)
+in this workshop we simply use browerify as modular, so you can move common js module system in front-end
+```js
+var React = require('react')
+var MyComponent = React.creatClass(...)
+module.exports = MyComponent
+```
+
 ## Components
 A React component is a class when you
 ```js
@@ -71,7 +80,10 @@ and they can have children
 </MyComponent>
 ```
 
-### Lifecycle of component you will gonna use
-#### getInitialState
-#### componentDidMount
-#### render
+### [Lifecycle of component](http://facebook.github.io/react/docs/component-specs.html) you will gonna use
+#### 1. getInitialState
+define your component's init *state*  while render to dom
+#### 2. componentDidMount
+put anything you wanna do here right after component mount to the dom
+#### 3. render
+what should render to dom
