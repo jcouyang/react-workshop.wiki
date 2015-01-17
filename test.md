@@ -12,6 +12,7 @@ There's already [test for news list](), please add test for the news item
 - async
 
 纯函数永远是最好测的，而依赖了一些全局变量，就会使得单元测试很难，所以我们要么消除全局变量，要么mock这些变量
+
 1. [Jest](http://facebook.github.io/jest/) 可以轻松解决mock以及async的问题 
 ```javascript
 jest.runAllTimers()
