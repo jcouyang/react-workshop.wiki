@@ -2,7 +2,7 @@
 
 `git checkout problem-2`
 
-There's already [test for news list](), please add test for the news item
+There's already [test for news list](https://github.com/jcouyang/react-workshop/blob/master/components/__tests__/news-list-test.js), please add test for the news item
 
 ## Spoiler
 如果你有写过前端（包含操作dom和ajax）的单元测试，你会发现不是一件容易的事情。
