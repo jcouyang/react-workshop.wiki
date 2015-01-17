@@ -28,4 +28,5 @@ jest.runAllTicks()
 ```
 
 <https://gist.github.com/jcouyang/34686f695cd28309759e>
+
 [example jest test](https://github.com/jcouyang/jest-sample)
