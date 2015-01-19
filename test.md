@@ -30,3 +30,11 @@ jest.runAllTicks()
 <https://gist.github.com/jcouyang/34686f695cd28309759e>
 
 [example jest test](https://github.com/jcouyang/jest-sample)
+
+这行可能很重要
+```diff
+    "unmockedModulePathPatterns": [
+      "<rootDir>/node_modules/react",
++      "<rootDir>/node_modules/material-ui"
+    ],
+```
